@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Parky Player</string>
+    <string name="widget_small_name">Parky Capsule</string>
+    <string name="widget_small_desc">Compact capsule playback widget with album artwork and quick controls</string>
+    <string name="widget_medium_name">Parky Card</string>
+    <string name="widget_medium_desc">Medium rounded card with progress bar, shuffle/repeat and playback controls</string>
+    <string name="widget_large_name">Parky Studio</string>
+    <string name="widget_large_desc">Large square widget with prominent artwork, full progress seeker and complete controls</string>
+</resources>

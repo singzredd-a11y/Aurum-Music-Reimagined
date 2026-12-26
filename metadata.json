@@ -1,0 +1,6 @@
+{
+  "name": "Parky Player",
+  "description": "Premium offline music player featuring parametric EQ, speed & pitch controls, liquid themes, and dynamic artwork extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
